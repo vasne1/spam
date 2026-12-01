@@ -1,0 +1,8 @@
+pkg update
+pkg install git -y
+pkg install python -y
+pkg install openssl
+pip install  requests
+pip install beautifulsoup4
+pip install colorama
+pip install pystyle
